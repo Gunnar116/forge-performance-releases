@@ -1,0 +1,38 @@
+[
+  [
+    "USDA FoodData Central",
+    "SR Legacy 2018, FNDDS 2021–23, Foundation and selected US Branded Foods October 2026. CC0. Generic values are per 100 g. Labels are per serving. https://fdc.nal.usda.gov/download-datasets/"
+  ],
+  [
+    "Health Canada · Canadian Nutrient File 2026",
+    "Contains information licensed under the Open Government Licence – Canada. Selected nutrients and measures. https://open.canada.ca/en/open-government-licence-canada/"
+  ],
+  [
+    "Norwegian Food Safety Authority · Matvaretabellen 2026",
+    "Selected nutrients and portions. Fiber added to available carbohydrate. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://www.matvaretabellen.no"
+  ],
+  [
+    "Finland · Fineli release 16",
+    "Finnish Food Composition Database. Copyright 2014 National Institute for Health and Welfare (THL). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://fineli.fi/ · Archived English rows. Selected nutrients, energy converted from kJ and fiber added to available carbohydrate."
+  ],
+  [
+    "France · ANSES Ciqual 2025",
+    "Du Chaffaut, Laure, Oseredczuk, Marine and Gauvreau-Béziat, Julie. Table de composition nutritionnelle des aliments Ciqual 2025, V1. Etalab Open Licence 2.0. Selected rows and nutrients, fiber added to available carbohydrate. https://doi.org/10.57745/RDMHWY"
+  ],
+  [
+    "Food Standards Australia New Zealand · Australian Food Composition Database, release 3",
+    "© Food Standards Australia New Zealand 2025. The separate foods-au.json table is adapted from AFCD, with selected nutrients, kJ converted to kcal, specific gravities converted to portions and fiber added to available carbohydrate. This derivative is distributed under the FSANZ Data User Licence Agreement, including its share-alike terms. https://www.foodstandards.gov.au/science-data/monitoringnutrients/afcd/datauserlicenceagreement\nThis work is based on Australian data, which may not be appropriate for use in other countries.\nThere are limitations associated with food composition databases. Food composition data used in the database or databases may represent an average of the nutrient content of a particular sample of foods and ingredients, determined at a particular time. The nutrient composition of foods and ingredients can vary substantially between batches and brands because of a number of factors, including changes in season, processing practices and ingredient source, and methods of calculation."
+  ],
+  [
+    "NIH Office of Dietary Supplements",
+    "National Institutes of Health, Office of Dietary Supplements. Dietary Supplement Label Database, 2026. https://dsld.od.nih.gov/ · CC0. Selected manufacturer declarations only. Check your package for changes, warnings and ingredients."
+  ],
+  [
+    "NYC DOHMH · MenuStat",
+    "2018 historical menus, selected rows. https://data.cityofnewyork.us/d/qgc5-ecnb"
+  ],
+  [
+    "Open Food Facts · Community",
+    "Online product data © Open Food Facts contributors under the Open Database License (ODbL). https://world.openfoodfacts.org/terms-of-use · https://opendatacommons.org/licenses/odbl/1-0/"
+  ]
+]

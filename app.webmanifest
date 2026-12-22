@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Forge Performance",
+  "short_name": "Forge Performance",
+  "description": "Plan and log strength workouts, and see your progress.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101215",
+  "theme_color": "#101215",
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
