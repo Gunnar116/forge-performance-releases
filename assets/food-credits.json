@@ -34,5 +34,17 @@
   [
     "Open Food Facts · Community",
     "Online product data © Open Food Facts contributors under the Open Database License (ODbL). https://world.openfoodfacts.org/terms-of-use · https://opendatacommons.org/licenses/odbl/1-0/"
+  ],
+  [
+    "UK · Public Health England, CoFID 2021",
+    "McCance and Widdowson’s Composition of Foods Integrated Dataset 2021. Crown copyright, Open Government Licence v3.0 (excluding third-party material). Selected per-100 g foods. Available carbohydrate plus AOAC fibre approximates US total carbohydrate; trace macros and fibre rounded to zero. Alcoholic beverages and ambiguous duplicate identifiers excluded. https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid"
+  ],
+  [
+    "Café drink estimates",
+    "Calculated using USDA FoodData Central ingredient portions, with illustrative regular and sugar-free syrup values based on Torani vanilla and classic hazelnut nutrition declarations (30 ml). Flavor formulations, actual pump volumes, ice and dairy quantities vary. Estimates are editable. https://www.torani.com/vanilla.html · https://www.torani.com/sugar-free-hazelnut-syrup.html · https://www.torani.com/sugar-free-vanilla-syrup.html"
+  ],
+  [
+    "Torani · selected syrup label facts",
+    "Per 30 ml (2 tablespoons), checked Dec 2026. Values reported as less than 1 g are left unknown. Product formulations vary. https://www.torani.com/sugar-free-vanilla-syrup.html · https://www.torani.com/sugar-free-hazelnut-syrup.html · https://www.torani.com/sugar-free-peppermint-syrup.html · https://www.torani.com/sugar-free-caramel-syrup.html · https://www.torani.com/sugar-free-irish-cream-syrup.html · https://www.torani.com/products/sugar-free-salted-caramel-syrup.html · https://www.torani.com/puremade-zero-sugar-hazelnut-syrup-750.html · https://www.torani.com/puremade-zero-sugar-caramel.html · https://www.torani.com/vanilla.html"
   ]
 ]
